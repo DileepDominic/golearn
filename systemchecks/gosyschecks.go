@@ -35,6 +35,10 @@ func bToMb(b uint64) uint64 {
 
 func main() {
 
+	    startPprof()
+
+    select {}
+
 	fmt.Println("========== GO RUNTIME ==========")
 	fmt.Printf("Go Version           = %s\n", runtime.Version())
 	fmt.Printf("GOOS                 = %s\n", runtime.GOOS)
